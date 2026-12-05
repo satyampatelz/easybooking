@@ -1,10 +1,23 @@
 # EasyBooking — Vehicle Booking Platform (Bihar)
 
+![Status: Demo](https://img.shields.io/badge/status-demo-orange)
+![React](https://img.shields.io/badge/React-19-61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178c6)
+![Bun](https://img.shields.io/badge/Bun-1.3-black)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Made for Bihar](https://img.shields.io/badge/made%20for-Bihar-purple)
+
 EasyBooking is a vehicle booking website/app for Bihar. Vehicle owners list their vehicles (bus, traveller, Innova, Fortuner, Scorpio, Bolero, Swift Dzire and more) with their own rent for each distance range, and customers book directly — no agent in between taking extra margin.
 
 Booking is for anytime travel: wedding/baraat, tour, airport/station, outstation and daily hire.
 
 > **Demo notice:** This is a demo build. All payments and OTPs are simulated — no real money, SMS or calls. All names, numbers and vehicles in the demo data are fictional. A real launch needs real authentication and a real payment gateway (UPI) first.
+
+## Screenshots
+
+| Desktop | Mobile |
+|---------|--------|
+| ![EasyBooking home — desktop](docs/screenshots/home-desktop.png) | ![EasyBooking home — mobile](docs/screenshots/home-mobile.png) |
 
 ## How it works
 
@@ -36,9 +49,23 @@ Example: bus rent ₹20,000 → token ₹2,000 with the platform, balance ₹18,
 - Drizzle SQL migrations in `drizzle/` (includes fictional demo seed data)
 - Package manager: Bun
 
-## Project plan
+## Project structure
 
-The full product plan (flows, money rules, launch plan) is in [`docs/Vehicle_Booking_Platform_Plan.md`](docs/Vehicle_Booking_Platform_Plan.md).
+```
+client/                 React + TypeScript app (mobile-first)
+  src/                  Pages, components, API client, vehicle photos
+server/                 Server actions and database schema
+drizzle/                SQL migrations + fictional demo seed data
+docs/                   Product plan, demo guide, roadmap, FAQ, screenshots
+```
+
+## Docs
+
+- [Product plan](docs/Vehicle_Booking_Platform_Plan.md) — flows, money rules, launch plan
+- [Demo testing guide](docs/DEMO_GUIDE.md) — test the full demo in 10 minutes
+- [Roadmap](docs/ROADMAP.md) — what is done, what a real launch still needs
+- [FAQ](docs/FAQ.md) — common questions from owners and customers
+- [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 ## License
 
